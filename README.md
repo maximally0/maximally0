@@ -7,6 +7,14 @@
 <h2 id="recent-creations">recent creations</h2>
 
 <table>
+<tr><td width="40%"><a href="https://github.com/maximally0/doxa"><img width="100%" src="https://raw.githubusercontent.com/maximally0/doxa/main/docs/assets/overview.webp" alt="doxa dashboard with sample brand recommendations"></a></td><td width="60%">
+<h3><a href="https://github.com/maximally0/doxa">doxa ↗</a></h3>
+<p>ask a few ai models what they’d buy. doxa shows you who they recommend, which sources they cite and whether anything changed after you updated your site.</p>
+</td></tr>
+<tr><td width="40%"><a href="https://github.com/maximally0/kino"><img width="100%" src="https://raw.githubusercontent.com/maximally0/kino/main/examples/vektor/sequence.gif" alt="shots from the vektor launch film"></a></td><td width="60%">
+<h3><a href="https://github.com/maximally0/kino">kino ↗</a></h3>
+<p>i built a skill for directing, animating and scoring product films. gave it a fictional running brand and made an 18-second launch film for it.</p>
+</td></tr>
 <tr><td width="40%"><a href="https://github.com/maximally0/collision-app"><img width="100%" src="https://raw.githubusercontent.com/maximally0/collision-app/main/public/demo/library-1440.webp" alt="collision preview"></a></td><td width="60%">
 <h3><a href="https://github.com/maximally0/collision-app">collision reader ↗</a></h3>
 <p>you can switch from reading a book to listening to it halfway through a sentence without losing your place.</p>
