@@ -2,6 +2,8 @@
 
 <p>i'm 18. lately i've been building desktop apps and open sourcing a lot of the software i use for marketing.</p>
 
+<p><a href="https://paramam.one/#tools">use my tools for free</a>　 /　 <a href="https://paramam.works/contact/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=profile">book a call with paramam works</a> if you want us to run your marketing.</p>
+
 <a href="#recent-creations">recent creations</a>　 /　 <a href="#other-projects">other projects</a>
 
 <h2 id="recent-creations">recent creations</h2>
