@@ -11,7 +11,7 @@ these days i'm building [paramam](https://paramam.works/), making films and turn
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/maximally0/kino"><img width="100%" src="desktop/kino.gif" alt="An 18-second launch film made with code."></a>
+<a href="https://github.com/maximally0/kino"><img width="100%" src="desktop/windows/kino.gif" alt="An 18-second launch film made with code."></a>
 <br><a href="https://github.com/maximally0/kino"><strong>kino ↗</strong></a><br>
 i gave my code a fictional running brand. it made a launch film.
 </td>
