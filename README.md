@@ -13,39 +13,39 @@ these days i'm building [paramam](https://paramam.works/), making films and turn
 <td width="50%" valign="top">
 <a href="https://github.com/maximally0/kino"><img width="100%" src="desktop/kino.gif" alt="An 18-second launch film made with code."></a>
 <br><a href="https://github.com/maximally0/kino"><strong>kino ↗</strong></a><br>
-i gave my code a fictional running brand and a friday deadline. it made an 18-second launch film.
+i gave my code a fictional running brand. it made a launch film.
 </td>
 
 <td width="50%" valign="top">
-<a href="https://github.com/maximally0/doxa"><img width="100%" src="desktop/doxa.png" alt="Doxa compares AI recommendations and sources."></a>
+<a href="https://github.com/maximally0/doxa"><img width="100%" src="desktop/windows/doxa.png" alt="Doxa compares AI recommendations and sources."></a>
 <br><a href="https://github.com/maximally0/doxa"><strong>doxa ↗</strong></a><br>
-ask a few AI models what they’d buy. see who they recommend and trace the answer back to the source.
+ask AI what it would buy. trace the answer back to the source.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/maximally0/collision-app"><img width="100%" src="desktop/reader.png" alt="Collision’s illustrated bookshelf."></a>
+<a href="https://github.com/maximally0/collision-app"><img width="100%" src="desktop/windows/reader.png" alt="Collision’s illustrated bookshelf."></a>
 <br><a href="https://github.com/maximally0/collision-app"><strong>collision reader ↗</strong></a><br>
-i wanted to go from reading a book to listening to it halfway through a sentence. and back again.
+switch from reading to listening in the middle of a sentence.
 </td>
 
 <td width="50%" valign="top">
-<a href="https://github.com/maximally0/paramam-finder"><img width="100%" src="desktop/finder.png" alt="Finder matches business names to phone listings."></a>
+<a href="https://github.com/maximally0/paramam-finder"><img width="100%" src="desktop/windows/finder.png" alt="Finder matches business names to phone listings."></a>
 <br><a href="https://github.com/maximally0/paramam-finder"><strong>finder ↗</strong></a><br>
-my dad had a list of businesses and needed phone numbers. now there’s a desktop app for that.
+my dad needed phone numbers for a list of companies. i made an app.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/maximally0/rishul.space"><img width="100%" src="desktop/site.png" alt="My personal site, built like a Windows 98 desktop."></a>
+<a href="https://github.com/maximally0/rishul.space"><img width="100%" src="desktop/windows/site.png" alt="My personal site, built like a Windows 98 desktop."></a>
 <br><a href="https://github.com/maximally0/rishul.space"><strong>rishul.space ↗</strong></a><br>
-my little corner of the internet. open a window, watch a film or try to catch a photo.
+my desktop on the web. see if you can catch a floating photo.
 </td>
 
 <td width="50%" valign="top">
-<a href="https://github.com/maximally0/maximally-main-website"><img width="100%" src="desktop/max.png" alt="Maximally at dusk, in pixels."></a>
+<a href="https://github.com/maximally0/maximally-main-website"><img width="100%" src="desktop/windows/max.png" alt="Maximally at dusk, in pixels."></a>
 <br><a href="https://github.com/maximally0/maximally-main-website"><strong>maximally ↗</strong></a><br>
-what started as a hackathon grew into a home for 15,000 builders. here’s what ran behind the scenes.
+my hackathon grew to 15,000 builders. here’s what ran it.
 </td>
 </tr>
 </table>
